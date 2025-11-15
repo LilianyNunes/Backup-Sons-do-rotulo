@@ -1,0 +1,53 @@
+name: sons_do_rotulo_novo
+description: "A new Flutter project."
+publish_to: 'none' 
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  permission_handler: ^11.0.1
+  camera: ^0.11.1
+  qr_flutter: ^4.1.0
+  cupertino_icons: ^1.0.8
+  url_launcher: ^6.0.10
+  google_mlkit_text_recognition: ^0.11.0
+  path_provider: ^2.1.2
+  string_similarity: ^2.0.0
+  diacritic: ^0.1.3
+  audioplayers: ^5.2.1
+  vibration: ^3.1.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+  - assets/logo.png
+  - assets/logo_fapeg.png
+  - assets/logo_ifgoiano.png
+  - assets/dev_liliany.jpg
+  - assets/dev_athos.jpeg
+  - assets/sounds/bip.mp3
+
+flutter_launcher_icons:
+  # Configurações para Android
+  android: "launcher_icon"
+  # Configurações para iOS
+  ios: true
+  # Caminho para a imagem da sua logo que você preparou no Passo 1
+  image_path: "assets/images/logo.png"
+  # (Opcional) Versão mínima do SDK Android. 21 é um bom padrão.
+  min_sdk_android: 21
+  # (Opcional, mas recomendado) Remove o canal alfa (transparência) para o ícone do iOS
+  remove_alpha_ios: true
